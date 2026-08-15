@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Atmosfera — App de Clima</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=DM+Serif+Display:ital@0;1&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header class="app-header">
+    <div class="app-header__inner">
+      <div class="brand">
+        <div class="brand__icon">🌤</div>
+        <div>
+          <div class="brand__title">Atmosfera</div>
+          <div class="brand__subtitle">previsão do tempo</div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="page is-active">
+      <div class="wrap">
+        <div class="page-title">
+          <div class="eyebrow eyebrow--green">dados em tempo real · OpenWeather</div>
+          <h1 class="h1">Como está<br><em class="em--green">o tempo agora?</em></h1>
+          <p class="lede">Busque uma cidade ou use sua localização. Sem configuração, sem chave para digitar — é só abrir e usar.</p>
+        </div>
+
+        <div class="proto-grid">
+          <!-- Controls -->
+          <div class="proto-controls">
+            <div class="panel">
+              <div class="eyebrow">Status</div>
+              <div id="app-status" class="app-status">Carregando sua localização...</div>
+            </div>
+
+            <div class="panel">
+              <div class="eyebrow">Decisões de design</div>
+              <div class="notes-list" id="notes-list"></div>
+            </div>
+          </div>
+
+          <!-- Phone mockup -->
+          <div class="proto-phone-wrap">
+            <div class="phone">
+              <div class="phone__screen" id="phone-screen">
+
+                <div class="statusbar">
+                  <span class="mono">9:41</span>
+                  <div class="notch"></div>
+                  <span class="mono">●●● 100%</span>
+                </div>
+
+                <div class="search-wrap">
+                  <div class="search-bar" id="search-bar">
+                    <span>🔍</span>
+                    <input id="city-search" placeholder="Buscar cidade..." autocomplete="off" />
+                    <button id="geo-btn" title="Usar minha localização">📍</button>
+                  </div>
+                  <div class="search-results" id="search-results" hidden></div>
+                </div>
+
+                <div class="city-row">
+                  <div>
+                    <div class="city-name" id="city-name">—</div>
+                    <div class="city-desc" id="city-desc">Carregando...</div>
+                  </div>
+                  <button class="unit-toggle" id="unit-toggle">°C</button>
+                </div>
+
+                <div class="big-temp-wrap">
+                  <div class="big-temp" id="big-temp">--°</div>
+                  <div class="big-temp-icon" id="big-icon">☀️</div>
+                  <div class="big-temp-label" id="big-label">—</div>
+                </div>
+
+                <div class="quick-stats" id="quick-stats"></div>
+
+                <div class="view-tabs" id="view-tabs">
+                  <button class="view-tab is-active" data-view="current">Agora</button>
+                  <button class="view-tab" data-view="forecast">Previsão</button>
+                  <button class="view-tab" data-view="details">Detalhes</button>
+                </div>
+
+                <div class="view-content">
+                  <div id="view-current" class="view-panel is-active">
+                    <div class="mono view-label">Próximas horas</div>
+                    <div class="hourly-scroll" id="hourly-scroll"></div>
+                  </div>
+                  <div id="view-forecast" class="view-panel">
+                    <div class="forecast-list" id="forecast-list"></div>
+                  </div>
+                  <div id="view-details" class="view-panel">
+                    <div class="details-grid" id="details-grid"></div>
+                  </div>
+                </div>
+
+              </div>
+            </div>
+            <div class="phone-hint">toque nas abas e botões acima para interagir</div>
+          </div>
+        </div>
+
+        <div class="next-steps">
+          <div class="panel-title" style="margin-bottom:20px">Próximos passos</div>
+          <div class="next-steps-grid" id="next-steps-grid"></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
