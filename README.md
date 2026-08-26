@@ -1,6 +1,4 @@
-# 🌤️ Atmosfera
-
-**Um app de clima com dados reais, localização automática e zero fricção para quem usa.**
+<p align="center"> <img src="static/assets/logo-wordmark.svg" alt="Atmosfera" width="420"> </p> <p align="center"><strong>Um app de clima com dados reais, localização automática e zero fricção para quem usa.</strong></p>
 
 Atmosfera é um protótipo full-stack de aplicativo de previsão do tempo. Em vez de pedir localização, cidade ou qualquer configuração manual, o app detecta onde você está e já mostra o clima — temperatura atual, sensação térmica, previsão hora a hora e para os próximos dias, tudo isso direto na tela, com um visual que muda conforme o céu lá fora.
 
