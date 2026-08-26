@@ -14,7 +14,7 @@ Atmosfera é um protótipo full-stack de aplicativo de previsão do tempo. Em ve
 
 ---
 
-## ✨ O que o Atmosfera faz
+## 💭 O que o Atmosfera faz
 
 - 📍 **Localização automática** — assim que o app abre, ele já pede sua localização e carrega o clima local, sem nenhum clique extra
 - 🔍 **Busca de cidade com autocomplete** — digite o nome de qualquer cidade e veja sugestões em tempo real
